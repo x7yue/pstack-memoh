@@ -1,11 +1,13 @@
 {
   "name": "pstack-memoh",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": true,
   "type": "module",
   "packageManager": "bun@1.3.14",
   "scripts": {
     "build": "bun src/build.ts",
+    "check:skills": "bun src/build.ts --skills-only --check",
+    "registry:local": "bun src/registry.ts",
     "validate": "bun src/build.ts --check",
     "typecheck": "tsc --noEmit"
   },
